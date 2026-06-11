@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there 💪
 
-<!--
-**Limboplays222/Limboplays222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Limbo,a lua/java scripter and a minecraft 3d modeler
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on a Minecraft smp plugin
+- 🌱 I’m currently learning more java and lua XD
+- 🤔 I’m looking for help with Roblox Games And Minecraft Plugins 
+- 💬 Ask me about anything roblox or minecraft coding realtied 
+- 📫 How to reach me: By my discord idkwhattonamemyselfxd. Or my email limboplays953@gmail.com
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: 
+- Fav Anime is one piece
+- I love pc building
+- I have a wacked sleep schedule 
